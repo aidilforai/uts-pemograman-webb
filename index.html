@@ -1,0 +1,193 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Aidil Company books - Jelajahi Dunia Sastra</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <header>
+        <div class="container">
+            <div>
+                <h1>📚 Aidil Company books</h1>
+                <p class="tagline">Jelajahi Dunia Sastra Tanpa Batas</p>
+            </div>
+        </div>
+    </header>
+
+    <nav>
+        <ul>
+            <li><a href="#home">Beranda</a></li>
+            <li><a href="#products">Produk Terbaru</a></li>
+            <li><a href="#purchase">Pembelian</a></li>
+            <li><a href="#catalog">Katalog</a></li>
+            <li><a href="#about">Tentang Kami</a></li>
+        </ul>
+    </nav>
+
+    <main class="container">
+        <!-- HERO SECTION -->
+        <section class="hero" id="home">
+            <h2>Selamat Datang di Toko Buku Terlengkap</h2>
+            <p>Temukan koleksi buku terbaik dari penulis terkenal dunia. Gratis ongkir untuk pembelian pertama Anda!</p>
+        </section>
+
+        <!-- PRODUCTS SECTION -->
+        <section id="products">
+            <h2>Produk Unggulan</h2>
+            <div class="products-grid">
+                <div class="product-card">
+                    <div class="product-image">📖</div>
+                    <div class="product-content">
+                        <h3>Fiksi Petualangan</h3>
+                        <p>Koleksi buku fiksi petualangan terbaik yang akan membawa Anda ke dunia baru yang menakjubkan.</p>
+                        <div class="product-price">Rp 45.000</div>
+                    </div>
+                </div>
+
+                <div class="product-card">
+                    <div class="product-image">📚</div>
+                    <div class="product-content">
+                        <h3>Novel Romantis</h3>
+                        <p>Cerita cinta yang menyentuh hati dari penulis-penulis fenomenal internasional.</p>
+                        <div class="product-price">Rp 55.000</div>
+                    </div>
+                </div>
+
+                <div class="product-card">
+                    <div class="product-image">📕</div>
+                    <div class="product-content">
+                        <h3>Self-Development</h3>
+                        <p>Panduan untuk meningkatkan diri dan mencapai potensi maksimal Anda dalam hidup.</p>
+                        <div class="product-price">Rp 60.000</div>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- PURCHASE FORM SECTION -->
+        <section id="purchase">
+            <h2>Form Pembelian Buku</h2>
+            <div class="form-section">
+                <div class="success-message" id="successMessage">✓ Form berhasil disubmit! Terima kasih atas pembelian Anda.</div>
+                <form id="purchaseForm">
+                    <!-- Text Input -->
+                    <div class="form-group">
+                        <label for="fullname">Nama Lengkap *</label>
+                        <input type="text" id="fullname" name="fullname" placeholder="Masukkan nama lengkap Anda" required>
+                        <div class="error-message">Nama lengkap harus diisi</div>
+                    </div>
+
+                    <!-- Email Input -->
+                    <div class="form-group">
+                        <label for="email">Email *</label>
+                        <input type="email" id="email" name="email" placeholder="example@email.com" required>
+                        <div class="error-message">Masukkan email yang valid</div>
+                    </div>
+
+                    <!-- Phone Number Input -->
+                    <div class="form-group">
+                        <label for="phone">Nomor Telepon (harus positif) *</label>
+                        <input type="tel" id="phone" name="phone" placeholder="08123456789" required>
+                        <div class="error-message">Nomor telepon harus berupa angka positif</div>
+                    </div>
+
+                    <!-- Select / Dropdown -->
+                    <div class="form-group">
+                        <label for="bookCategory">Kategori Buku Favorit *</label>
+                        <select id="bookCategory" name="bookCategory" required>
+                            <option value="">-- Pilih Kategori --</option>
+                            <option value="fiction">Fiksi</option>
+                            <option value="romance">Romantis</option>
+                            <option value="self-dev">Self-Development</option>
+                            <option value="mystery">Misteri</option>
+                            <option value="history">Sejarah</option>
+                        </select>
+                        <div class="error-message">Pilih kategori buku</div>
+                    </div>
+
+                    <!-- Password Input (for password) -->
+                    <div class="form-group">
+                        <label for="password">Password Akun *</label>
+                        <input type="password" id="password" name="password" placeholder="Buat password yang aman" required>
+                        <div class="error-message">Password harus diisi (minimal 6 karakter)</div>
+                    </div>
+
+                    <!-- Number Input (Price) -->
+                    <div class="form-group">
+                        <label for="budget">Budget Harga Buku (Rp) *</label>
+                        <input type="number" id="budget" name="budget" placeholder="50000" min="0" required>
+                        <div class="error-message">Budget harus berupa angka positif</div>
+                    </div>
+
+                    <!-- Radio Buttons -->
+                    <div class="form-group">
+                        <label>Metode Pengiriman *</label>
+                        <div class="radio-group">
+                            <label>
+                                <input type="radio" name="shipping" value="standard" required> Standard (3-5 hari)
+                            </label>
+                            <label>
+                                <input type="radio" name="shipping" value="express"> Express (1-2 hari)
+                            </label>
+                            <label>
+                                <input type="radio" name="shipping" value="next-day"> Next Day Delivery
+                            </label>
+                        </div>
+                        <div class="error-message">Pilih metode pengiriman</div>
+                    </div>
+
+                    <!-- Checkboxes -->
+                    <div class="form-group">
+                        <label>Pilihan Tambahan *</label>
+                        <div class="checkbox-group">
+                            <label>
+                                <input type="checkbox" name="wrapping" value="gift-wrap"> Bungkus Hadiah (+Rp 15.000)
+                            </label>
+                            <label>
+                                <input type="checkbox" name="insurance" value="insurance"> Asuransi Pengiriman (+Rp 10.000)
+                            </label>
+                            <label>
+                                <input type="checkbox" name="bookmark" value="bookmark"> Tambah Bookmark Gratis
+                            </label>
+                        </div>
+                        <div class="error-message">Pilih minimal satu opsi tambahan</div>
+                    </div>
+
+                    <!-- Text Area -->
+                    <div class="form-group">
+                        <label for="notes">Catatan Khusus</label>
+                        <textarea id="notes" name="notes" rows="4" placeholder="Tulis catatan atau permintaan khusus Anda di sini..."></textarea>
+                    </div>
+
+                    <button type="submit">Proses Pembelian</button>
+                </form>
+            </div>
+        </section>
+
+        <!-- DYNAMIC CATALOG SECTION -->
+        <section id="catalog">
+            <h2>Katalog Buku Dinamis</h2>
+            <div class="list-section">
+                <div class="add-item-form">
+                    <input type="text" id="newItemTitle" placeholder="Judul buku baru...">
+                    <input type="text" id="newItemAuthor" placeholder="Penulis...">
+                    <button type="button" onclick="addItem()">Tambah Buku</button>
+                </div>
+                <div class="items-list" id="itemsList">
+                    <div class="empty-state">Memuat katalog buku...</div>
+                </div>
+            </div>
+        </section>
+    </main>
+
+    <footer>
+       <p>&copy; 2026 Aidil Company books. Semua Hak Dilindungi.</p>
+        <p>Hubungi Kami: info@AidilCompanybooks.com | +62-898-4826-208</p>
+        <p>Alamat: Jl. Ampera No. 08, Medan, Indonesia</p>
+    </footer>
+
+    <script src="script.js"></script>
+</body>
+</html>
